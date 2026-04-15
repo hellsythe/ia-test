@@ -1,10 +1,10 @@
 import { Module } from '@nestjs/common';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
+import { InfrastructureModule } from 'ia-local-package/shared/infrastructure/infrastructure.module';
+import { StudentsModule } from './students/students.module';
 
 @Module({
-  imports: [],
-  controllers: [AppController],
-  providers: [AppService],
+  imports: [InfrastructureModule, StudentsModule],
+  controllers: [],
+  providers: [],
 })
 export class AppModule {}
